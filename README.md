@@ -1,6 +1,6 @@
 # Odoo Apps – Modules communautaires pour Odoo 18
 
-Ce dépôt rassemble une collection de modules communautaires pour Odoo 18 développés par **Odoo Mates**. Ils couvrent divers domaines tels que la comptabilité, la gestion budgétaire, les ressources humaines, et bien d’autres.
+Ce dépôt rassemble une collection de modules communautaires pour Odoo 18 développés par **Odoo Mates**. Ils couvrent la comptabilité, la gestion budgétaire et la paie.
 
 ---
 
@@ -40,7 +40,7 @@ Ce dossier est prévu pour centraliser les scripts d’automatisation, de mainte
 
 1. **Cloner** ce dépôt dans le chemin des modules d’Odoo 18 :
    ```bash
-   git clone https://github.com/[votre-utilisateur]/odooapps.git
+   git clone --branch 18.0 https://github.com/Tibo2403/odooapps.git
    ```
 
 2. **Ajouter** le dossier cloné à la configuration d’Odoo, par exemple dans le fichier `odoo.conf` via l’option `addons_path` ou en utilisant `--addons-path` lors du lancement du serveur.
